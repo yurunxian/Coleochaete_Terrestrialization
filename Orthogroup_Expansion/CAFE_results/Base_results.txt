@@ -1,0 +1,4 @@
+Model Base Final Likelihood (-lnL): 157974
+Lambda: 0.00072290160571973
+Maximum possible lambda for this topology: 0.00125616
+98 values were attempted (0% rejected)
