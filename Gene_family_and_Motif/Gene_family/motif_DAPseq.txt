@@ -1,0 +1,336 @@
+Gene family	Type	Motif	Evidence
+2014_3_3	Type IV	cluster_21	BPC1: AT5G10450; 
+AAO	Type IV	cluster_01_1	
+AAO	Type IV	cluster_02_5	MYB96: AT1G04580; 
+ABA2	Type I	cluster_01_9	
+ABA2	Type I	cluster_02_5	
+ABA2	Type I	cluster_02_9	MYB49: AT3G42960; MYB58: AT4G03140; 
+ABA2	Type I	cluster_04_4	
+ABA2	Type I	cluster_05_2	AT5G56840: AT2G47120; At3g11280: AT2G47120; 
+ABA2	Type I	cluster_08_1	SGR5: AT3G29260,AT4G03140; 
+ABA2	Type I	cluster_08_2	
+ABA2	Type I	cluster_09_1	
+ABA2	Type I	cluster_09_3	
+ABA2	Type I	cluster_15_1	
+ABA2	Type I	cluster_17_3	
+ABA2	Type I	cluster_21	
+ABA2	Type I	cluster_24	ERF8: AT2G47140; 
+ABA2	Type I	cluster_37	
+ABCB	Type IV	cluster_01_3	
+ABCB	Type IV	cluster_01_6	
+ABCB	Type IV	cluster_02_4	
+ABCB	Type IV	cluster_02_6	MYB116: AT1G02520,AT4G18050; MYB27: AT3G62150,AT4G18050; MYB57: AT4G18050; MYB62: AT3G55320,AT3G62150,AT4G18050; 
+ABCB	Type IV	cluster_02_8	MYB61: AT3G55320; MYB67: AT3G55320; MYB99: AT3G55320; 
+ABCB	Type IV	cluster_07_4	CAMTA1: AT4G01820; FAR1: AT4G01820; 
+ABF2	Type IV	cluster_04_1	
+ABF2	Type IV	cluster_12_1	
+ABF2	Type IV	cluster_21	BPC1: AT2G36270; 
+ABI3	Type I	cluster_02_1	
+ABI3	Type I	cluster_03	
+ABI3	Type I	cluster_06	
+ABI3	Type I	cluster_08_1	IDD4: AT1G28300; MGP: AT1G28300; 
+ABI3	Type I	cluster_08_2	
+ABI3	Type I	cluster_11	
+ABI3	Type I	cluster_21	BPC1: AT1G28300,AT3G26790; 
+ABI3	Type I	cluster_23	
+ABI3	Type I	cluster_24	
+AHK2_3_4	Type I	cluster_07_3	
+AHK2_3_4	Type I	cluster_08_1	IDD5: AT5G35750; IDD7: AT5G35750; MGP: AT5G35750; SGR5: AT5G35750; 
+AHK2_3_4	Type I	cluster_11	
+AHK2_3_4	Type I	cluster_16	
+ANN	Type III	cluster_08_1	IDD5: AT5G65020; 
+ANN	Type III	cluster_16	
+ANN	Type III	cluster_21	BPC1: AT2G38760; 
+ANN	Type III	cluster_37	
+AOC	Type II	cluster_01_6	
+AOC	Type II	cluster_01_9	
+AOC	Type II	cluster_05_1	WIP5: AT3G25770; 
+AOC	Type II	cluster_08_2	
+AOC	Type II	cluster_35	
+AOS	Type III	cluster_07_1	
+AOS	Type III	cluster_07_3	
+AOS	Type III	cluster_15_1	
+AOS	Type III	cluster_37	
+AREB	Type IV	cluster_12_1	
+ARF	Type IV	cluster_01_6	
+ARF	Type IV	cluster_01_9	TCP20: AT1G19220; TCP7: AT1G19220; 
+ARF	Type IV	cluster_03	
+ARF	Type IV	cluster_07_4	
+ARF	Type IV	cluster_17_2	
+ARF	Type IV	cluster_17_3	
+ASF1	Type III	cluster_15_1	
+AUX_IAA	Type IV	cluster_21	BPC1: AT1G04550,AT2G22670,AT2G33310,AT3G04730,AT3G23030,AT3G62100,AT4G14550,AT4G14560,AT5G43700,AT5G65670; 
+AUX_IAA	Type IV	cluster_23	AGL63: AT3G23030; SVP: AT5G65670; 
+AUX_LAX	Type II	cluster_01_1	
+AUX_LAX	Type II	cluster_07_3	
+AUX_LAX	Type II	cluster_19	
+AUX_LAX	Type II	cluster_21	BPC1: AT2G21050,AT2G38120,AT5G01240; 
+AUX_LAX	Type II	cluster_24	
+AUX_LAX	Type II	cluster_31	
+BBX	Type IV	cluster_01_6	
+BBX	Type IV	cluster_17_3	
+BBX	Type IV	cluster_21	BPC1: AT3G21150,AT5G54470; 
+BKI1	Type I	cluster_07_1	
+BKI1	Type I	cluster_07_3	ABI5: AT5G26230; HY5: AT5G26230; 
+BKI1	Type I	cluster_16	
+BKI1	Type I	cluster_19	
+BZR1_BES1	Type III	cluster_07_3	ABI5: AT1G19350; BAM8: AT1G78700; HY5: AT1G19350; 
+BZR1_BES1	Type III	cluster_21	BPC1: AT1G19350; 
+CBF1_2_3	Type I	cluster_01_1	
+CBF1_2_3	Type I	cluster_01_5	
+CBF1_2_3	Type I	cluster_01_6	
+CBF1_2_3	Type I	cluster_01_7	
+CBF1_2_3	Type I	cluster_01_9	TCP20: AT1G12610; TCP7: AT1G12610,AT5G51990; 
+CBF1_2_3	Type I	cluster_02_5	
+CBF1_2_3	Type I	cluster_02_9	MYB58: AT4G32800; MYB83: AT4G32800; 
+CBF1_2_3	Type I	cluster_03	
+CBF1_2_3	Type I	cluster_04_1	
+CBF1_2_3	Type I	cluster_04_4	
+CBF1_2_3	Type I	cluster_06	SOL1: AT4G06746,AT5G52020; TCX2: AT5G11590,AT2G44940; 
+CBF1_2_3	Type I	cluster_07_1	CAMTA5: AT1G12610; 
+CBF1_2_3	Type I	cluster_07_2	bHLH80: AT5G52020; 
+CBF1_2_3	Type I	cluster_07_3	ABI5: AT5G51990,AT1G12630; BAM8: AT1G12630,AT2G44940; BZR1: AT1G12630; GBF3: AT4G25480,AT1G12630,AT2G35700; HY5: AT5G51990,AT1G12630; 
+CBF1_2_3	Type I	cluster_07_4	CAMTA1: AT5G51990; 
+CBF1_2_3	Type I	cluster_08_1	IDD4: AT5G51990,AT1G77200; IDD5: AT5G51990,AT1G77200; IDD7: AT5G51990,AT1G77200; JKD: AT5G51990,AT1G77200; MGP: AT5G51990,AT1G77200; SGR5: AT1G46768,AT4G06746,AT5G51990; 
+CBF1_2_3	Type I	cluster_08_2	
+CBF1_2_3	Type I	cluster_09_1	
+CBF1_2_3	Type I	cluster_10_4	WRKY22: AT4G32800; WRKY27: AT4G32800; WRKY29: AT4G32800; WRKY45: AT4G06746; WRKY71: AT4G06746; 
+CBF1_2_3	Type I	cluster_11	
+CBF1_2_3	Type I	cluster_12_3	
+CBF1_2_3	Type I	cluster_14_1	
+CBF1_2_3	Type I	cluster_14_3	TGA1: AT1G01250; 
+CBF1_2_3	Type I	cluster_14_4	TGA10: AT5G51990; TGA2: AT5G51990; TGA3: AT5G51990; TGA4: AT5G51990; TGA5: AT5G51990; TGA6: AT5G51990; TGA9: AT5G51990; 
+CBF1_2_3	Type I	cluster_15_1	
+CBF1_2_3	Type I	cluster_15_2	LBD18: AT1G12610,AT5G51990; 
+CBF1_2_3	Type I	cluster_16	
+CBF1_2_3	Type I	cluster_20	
+CBF1_2_3	Type I	cluster_21	BPC1: AT1G77200,AT4G32800; 
+CBF1_2_3	Type I	cluster_23	
+CBF1_2_3	Type I	cluster_24	ABR1: AT4G06746; CRF4: AT4G06746; ERF105: AT4G06746,AT1G33760; ERF2: AT4G06746; ERF4: AT4G06746; ERF8: AT4G06746; LEP: AT4G06746; 
+CBF1_2_3	Type I	cluster_29	
+CBF1_2_3	Type I	cluster_31	
+CBF1_2_3	Type I	cluster_34	
+CBF1_2_3	Type I	cluster_35	
+CBF1_2_3	Type I	cluster_37	
+CBL	Type IV	cluster_02_4	
+CIB	Type IV	cluster_01_9	TCP7: AT1G59640; 
+CIB	Type IV	cluster_02_9	MYB58: AT2G18300; 
+CIB	Type IV	cluster_03	
+CIB	Type IV	cluster_04_1	
+CIB	Type IV	cluster_07_1	
+CIB	Type IV	cluster_08_1	IDD4: AT5G50915,AT3G23690,AT3G07340; IDD5: AT5G50915; IDD7: AT5G50915; JKD: AT5G50915; MGP: AT5G50915; SGR5: AT5G50915,AT3G23690; 
+CIB	Type IV	cluster_14_1	
+CIB	Type IV	cluster_15_1	
+CIB	Type IV	cluster_16	
+CIB	Type IV	cluster_17_2	
+CIB	Type IV	cluster_27_1	
+CIB	Type IV	cluster_35	
+CIPK	Type III	cluster_01_1	
+CIPK	Type III	cluster_01_3	
+CIPK	Type III	cluster_02_4	
+CIPK	Type III	cluster_04_1	
+CIPK	Type III	cluster_11	MYB118: AT2G30360,AT2G38490,AT5G01810,AT2G26980,AT1G01140; MYB119: AT2G30360,AT1G01140; MYB3R4: AT4G14580; MYB56: AT1G29230; MYB77: AT4G14580; 
+CIPK	Type III	cluster_16	
+CNGC	Type II	cluster_01_3	
+CNGC	Type II	cluster_01_5	
+CNGC	Type II	cluster_02_4	
+CNGC	Type II	cluster_02_5	
+CNGC	Type II	cluster_02_9	MYB74: AT1G01340; 
+CNGC	Type II	cluster_08_1	IDD4: AT4G01010; IDD5: AT4G01010; JKD: AT4G01010; MGP: AT4G01010; SGR5: AT4G01010; 
+CPK3	Type IV	cluster_01_6	
+CPK3	Type IV	cluster_01_9	
+CPK3	Type IV	cluster_31	
+CPS_KS	Type I	cluster_08_2	
+CPS_KS	Type I	cluster_11	MYB56: AT4G02780; 
+CPS_KS	Type I	cluster_14_4	
+CPS_KS	Type I	cluster_15_1	
+CPS_KS	Type I	cluster_23	
+CPS_KS	Type I	cluster_24	
+DML2	Type IV	cluster_11	
+DOG1	Type II	cluster_08_1	IDD4: AT4G18650,AT4G18660,AT5G45830; IDD5: AT4G18660,AT5G45830; IDD7: AT5G45830; JKD: AT5G45830; MGP: AT5G45830; SGR5: AT5G45830; 
+DREB2A	Type IV	cluster_01_1	
+DREB2A	Type IV	cluster_01_9	
+DREB2A	Type IV	cluster_10_4	WRKY27: AT2G40340; WRKY3: AT2G40340; 
+DREB2A	Type IV	cluster_11	MYB44: AT3G57600; 
+DREB2A	Type IV	cluster_14_1	
+DREB2A	Type IV	cluster_15_1	
+DREB2A	Type IV	cluster_16	AT1G19040: AT2G40350,AT3G11020; 
+DREB2A	Type IV	cluster_20	
+DREB2A	Type IV	cluster_21	BPC1: AT1G75490; 
+DREB2A	Type IV	cluster_31	
+DREB2A	Type IV	cluster_37	
+ELF3	Type IV	cluster_02_9	MYB58: AT2G25930; 
+GA3ox	Type I	cluster_07_3	
+GA3ox	Type I	cluster_08_1	IDD4: AT1G15550,AT1G80340; IDD5: AT1G15550,AT1G80340; IDD7: AT1G15550,AT1G80340; JKD: AT1G80340; MGP: AT1G15550,AT1G80340; SGR5: AT1G15550; 
+GA3ox	Type I	cluster_08_2	
+GA3ox	Type I	cluster_16	
+GA3ox	Type I	cluster_23	AGL63: AT1G80340; SVP: AT1G80340; 
+GA3ox	Type I	cluster_24	
+GH3_JAR1	Type I	cluster_01_1	
+GH3_JAR1	Type I	cluster_01_5	TCP24: AT4G03400; TCP3: AT4G03400; 
+GH3_JAR1	Type I	cluster_04_3	
+GH3_JAR1	Type I	cluster_08_1	IDD4: AT4G37390,AT5G13360; IDD5: AT5G13360; IDD7: AT5G13360; JKD: AT4G37390,AT5G13360; MGP: AT4G37390,AT5G13360; SGR5: AT4G37390,AT5G13360,AT5G13370; 
+GH3_JAR1	Type I	cluster_08_2	
+GH3_JAR1	Type I	cluster_14_4	TGA4: AT1G59500,AT4G37390; 
+GH3_JAR1	Type I	cluster_15_1	
+GH3_JAR1	Type I	cluster_16	
+GH3_JAR1	Type I	cluster_17_3	
+GH3_JAR1	Type I	cluster_21	BPC1: AT4G03400,AT4G27260,AT5G54510; 
+GH3_JAR1	Type I	cluster_31	
+GH3_JAR1	Type I	cluster_37	
+GRX	Type I	cluster_01_1	
+GRX	Type I	cluster_02_4	
+GRX	Type I	cluster_02_5	
+GRX	Type I	cluster_02_9	
+GRX	Type I	cluster_07_3	GBF3: AT2G47870,AT3G62950; HY5: AT3G62950,AT1G28480; 
+GRX	Type I	cluster_07_4	
+GRX	Type I	cluster_12_1	
+GRX	Type I	cluster_14_1	
+GRX	Type I	cluster_15_1	
+GRX	Type I	cluster_16	
+GRX	Type I	cluster_17_3	
+GRX	Type I	cluster_21	BPC1: AT5G18600,AT5G14070,AT3G02000,AT4G33040,AT5G11930; 
+GRX	Type I	cluster_24	ABR1: AT2G47870; 
+GRX	Type I	cluster_37	
+HP	Type IV	cluster_01_3	
+HP	Type IV	cluster_21	
+HsfA	Type IV	cluster_02_4	
+HsfB	Type II	cluster_01_1	
+HsfB	Type II	cluster_01_6	
+HsfB	Type II	cluster_02_5	
+HsfB	Type II	cluster_02_9	MYB58: AT4G11660; MYB63: AT4G36990; MYB83: AT4G11660; 
+HsfB	Type II	cluster_15_2	
+HsfB	Type II	cluster_21	BPC1: AT4G11660,AT1G46264; 
+HsfB	Type II	cluster_23	
+HsfB	Type II	cluster_38	
+HSP70	Type IV	cluster_27_1	
+HY5	Type IV	cluster_01_3	
+ICE1	Type I	cluster_01_5	
+ICE1	Type I	cluster_02_6	
+ICE1	Type I	cluster_02_9	
+ICE1	Type I	cluster_04_1	
+ICE1	Type I	cluster_07_1	
+ICE1	Type I	cluster_08_1	IDD4: AT2G16910; IDD5: AT2G16910; IDD7: AT2G16910; MGP: AT2G16910; 
+ICE1	Type I	cluster_08_2	
+ICE1	Type I	cluster_10_4	WRKY8: AT5G10570; 
+ICE1	Type I	cluster_11	MYB3R5: AT1G12860; 
+ICE1	Type I	cluster_21	BPC1: AT1G12860; 
+ICE1	Type I	cluster_23	
+ICE1	Type I	cluster_29	
+ICE1	Type I	cluster_31	
+JASSY	Type IV	cluster_02_4	
+JAZ	Type III	cluster_01_5	TCP24: AT1G19180; TCP3: AT1G19180; 
+JAZ	Type III	cluster_01_9	
+JAZ	Type III	cluster_02_9	MYB58: AT1G70700; 
+JAZ	Type III	cluster_03	
+JAZ	Type III	cluster_07_1	
+JAZ	Type III	cluster_08_2	
+JAZ	Type III	cluster_11	
+JAZ	Type III	cluster_17_3	
+JAZ	Type III	cluster_23	AGL15: AT1G48500; 
+JAZ	Type III	cluster_25	
+JAZ	Type III	cluster_33	
+JMT	Type III	cluster_01_1	
+JMT	Type III	cluster_01_5	
+JMT	Type III	cluster_01_6	
+JMT	Type III	cluster_09_3	
+JMT	Type III	cluster_12_1	
+JMT	Type III	cluster_15_1	
+JMT	Type III	cluster_17_2	
+JMT	Type III	cluster_17_3	
+JMT	Type III	cluster_21	BPC1: AT1G19640,AT4G36470,AT5G37990,AT5G38020,AT5G55250; 
+JMT	Type III	cluster_25	
+KAI2_D14	Type IV	cluster_15_2	
+LNK	Type IV	cluster_02_4	
+LNK	Type IV	cluster_07_1	
+LOX	Type III	cluster_01_5	
+LOX	Type III	cluster_02_4	
+LOX	Type III	cluster_21	BPC1: AT3G22400,AT1G17420; 
+NCED	Type IV	cluster_15_2	LBD18: AT1G78390; 
+NCED	Type IV	cluster_19	
+NF-YB	Type II	cluster_01_6	
+NF-YB	Type II	cluster_15_1	TINY: AT4G14540; 
+NF-YB	Type II	cluster_20	
+OPR	Type IV	cluster_04_3	
+OPR	Type IV	cluster_15_1	
+OPR	Type IV	cluster_20	
+OSCA1	Type IV	cluster_03	
+OSCA1	Type IV	cluster_15_1	
+OSCA1	Type IV	cluster_25	
+OXI1	Type I	cluster_21	BPC1: AT1G51170; 
+OXI1	Type I	cluster_24	
+PAL	Type I	cluster_01_1	
+PAL	Type I	cluster_01_9	
+PAL	Type I	cluster_02_4	
+PAL	Type I	cluster_02_5	
+PAL	Type I	cluster_02_9	MYB13: AT2G37040,AT3G53260,AT3G10340; MYB58: AT2G37040,AT3G53260,AT3G10340; MYB63: AT2G37040,AT3G53260,AT3G10340; MYB74: AT2G37040; MYB83: AT2G37040,AT3G53260,AT3G10340; 
+PAL	Type I	cluster_08_2	
+PAL	Type I	cluster_13_2	
+PAL	Type I	cluster_14_1	
+PAL	Type I	cluster_15_1	
+PAL	Type I	cluster_16	
+PAL	Type I	cluster_21	
+PAL	Type I	cluster_24	ERF105: AT5G04230; 
+PAL	Type I	cluster_48	LBD13: AT5G04230; 
+PHOT	Type IV	cluster_19	
+PIF3_4	Type III	cluster_02_4	
+PIF3_4	Type III	cluster_06	
+PIF3_4	Type III	cluster_08_2	
+PIF3_4	Type III	cluster_15_1	
+PIF3_4	Type III	cluster_21	BPC1: AT1G09530,AT2G46970,AT3G62090; 
+PIF3_4	Type III	cluster_37	
+PIN	Type IV	cluster_04_4	AT2G40260: AT1G70940; 
+PIN	Type IV	cluster_16	
+PP2C	Type IV	cluster_17_2	
+PUB11	Type III	cluster_01_3	
+PUB11	Type III	cluster_02_9	
+PYL2	Type IV	cluster_02_5	
+PYL2	Type IV	cluster_09_1	
+PYL2	Type IV	cluster_09_2	
+PYL2	Type IV	cluster_20	
+RAFB4	Type III	cluster_21	BPC1: AT1G04700; 
+Rbohs	Type IV	cluster_02_5	
+RCD1	Type III	cluster_15_1	
+RR-A	Type III	cluster_01_5	
+RR-A	Type III	cluster_01_9	
+RR-A	Type III	cluster_09_1	
+RR-A	Type III	cluster_15_1	
+RR-A	Type III	cluster_25	
+RVE_CCA1_LHY	Type II	cluster_11	
+SMXL	Type I	cluster_15_1	
+SMXL	Type I	cluster_24	
+SNRK2II_III	Type III	cluster_01_6	
+SNRK2II_III	Type III	cluster_15_1	
+SNRK2II_III	Type III	cluster_20	
+TAA	Type III	cluster_04_1	
+TAA	Type III	cluster_06	
+TAA	Type III	cluster_09_1	
+TAA	Type III	cluster_21	
+TGA	Type IV	cluster_07_4	
+TGA	Type IV	cluster_14_1	
+TIR1_AFB_COI1	Type III	cluster_01_1	
+TIR1_AFB_COI1	Type III	cluster_02_4	
+TIR1_AFB_COI1	Type III	cluster_08_1	
+TIR1_AFB_COI1	Type III	cluster_14_4	
+TIR1_AFB_COI1	Type III	cluster_15_1	
+TIR1_AFB_COI1	Type III	cluster_20	
+TIR1_AFB_COI1	Type III	cluster_23	
+TIR1_AFB_COI1	Type III	cluster_24	
+YUCCA	Type I	cluster_01_9	
+YUCCA	Type I	cluster_02_2	AT1G72740: AT5G25620,AT1G04610; 
+YUCCA	Type I	cluster_02_3	
+YUCCA	Type I	cluster_02_4	
+YUCCA	Type I	cluster_02_5	
+YUCCA	Type I	cluster_02_8	MYB61: AT1G04610; MYB67: AT1G04610; 
+YUCCA	Type I	cluster_02_9	
+YUCCA	Type I	cluster_04_1	
+YUCCA	Type I	cluster_05_2	AT3G10580: AT5G25620; AT5G56840: AT5G25620; AT5G61620: AT5G25620; 
+YUCCA	Type I	cluster_07_1	
+YUCCA	Type I	cluster_08_2	
+YUCCA	Type I	cluster_11	MYB56: AT5G25620; 
+YUCCA	Type I	cluster_15_1	
+YUCCA	Type I	cluster_16	
+YUCCA	Type I	cluster_21	BPC1: AT5G11320,AT4G13260,AT5G25620,AT4G28720; 
+YUCCA	Type I	cluster_23	AGL15: AT4G13260; AGL63: AT4G13260; SVP: AT4G13260; 
+YUCCA	Type I	cluster_24	
+YUCCA	Type I	cluster_37	
