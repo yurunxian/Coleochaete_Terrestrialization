@@ -1,5 +1,5 @@
 *.pl linguist-language=Perl
 *.R linguist-language=R
 *.ipynb linguist-language=NA
-*.go linguist-language=perl
-*.GO linguist-language=perl
+*.go linguist-language=NA
+*.GO linguist-language=NA
