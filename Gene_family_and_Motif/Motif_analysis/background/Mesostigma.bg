@@ -1,0 +1,24 @@
+# 1-order Markov frequencies from file /data/yurx/work/Terrestrialization_new/database/genome/Mesostigma.fasta
+# seqs: 2352    min: 1517    max: 14328022    avg: 187797.1    sum: 441698809    alph: DNA
+# order 0
+A 2.284e-01
+C 2.716e-01
+G 2.716e-01
+T 2.284e-01
+# order 1
+AA 5.514e-02
+AC 5.863e-02
+AG 5.970e-02
+AT 5.492e-02
+CA 7.672e-02
+CC 7.876e-02
+CG 5.643e-02
+CT 5.970e-02
+GA 5.590e-02
+GC 7.831e-02
+GG 7.876e-02
+GT 5.863e-02
+TA 4.064e-02
+TC 5.590e-02
+TG 7.672e-02
+TT 5.514e-02

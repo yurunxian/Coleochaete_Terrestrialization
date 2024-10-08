@@ -1,0 +1,24 @@
+# 1-order Markov frequencies from file /data/yurx/work/Terrestrialization_new/database/genome/Spirogloea.fasta
+# seqs: 19678    min: 100    max: 2319553    avg: 8696.9    sum: 171136975    alph: DNA
+# order 0
+A 2.175e-01
+C 2.825e-01
+G 2.825e-01
+T 2.175e-01
+# order 1
+AA 4.988e-02
+AC 5.085e-02
+AG 7.272e-02
+AT 4.404e-02
+CA 7.790e-02
+CC 7.322e-02
+CG 5.868e-02
+CT 7.272e-02
+GA 5.930e-02
+GC 9.916e-02
+GG 7.322e-02
+GT 5.085e-02
+TA 3.040e-02
+TC 5.930e-02
+TG 7.790e-02
+TT 4.988e-02

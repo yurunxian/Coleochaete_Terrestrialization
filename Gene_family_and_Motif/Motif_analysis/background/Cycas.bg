@@ -1,0 +1,24 @@
+# 1-order Markov frequencies from file /data/yurx/work/Terrestrialization_new/database/genome/Cycas.fasta
+# seqs: 924    min: 4980    max: 1275696759    avg: 11345098.5    sum: 10482871026    alph: DNA
+# order 0
+A 3.205e-01
+C 1.795e-01
+G 1.795e-01
+T 3.205e-01
+# order 1
+AA 1.061e-01
+AC 4.860e-02
+AG 6.236e-02
+AT 1.035e-01
+CA 6.377e-02
+CC 4.180e-02
+CG 1.154e-02
+CT 6.236e-02
+GA 5.901e-02
+GC 3.007e-02
+GG 4.180e-02
+GT 4.860e-02
+TA 9.166e-02
+TC 5.901e-02
+TG 6.377e-02
+TT 1.061e-01

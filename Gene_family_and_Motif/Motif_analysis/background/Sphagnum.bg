@@ -1,0 +1,24 @@
+# 1-order Markov frequencies from file /data/yurx/work/Terrestrialization_new/database/genome/Sphagnum.fasta
+# seqs: 36    min: 33116    max: 31494807    avg: 10975977.2    sum: 395135179    alph: DNA
+# order 0
+A 3.177e-01
+C 1.823e-01
+G 1.823e-01
+T 3.177e-01
+# order 1
+AA 1.179e-01
+AC 5.235e-02
+AG 5.423e-02
+AT 9.313e-02
+CA 7.581e-02
+CC 4.145e-02
+CG 1.086e-02
+CT 5.423e-02
+GA 5.496e-02
+GC 3.359e-02
+GG 4.145e-02
+GT 5.235e-02
+TA 6.893e-02
+TC 5.496e-02
+TG 7.581e-02
+TT 1.179e-01

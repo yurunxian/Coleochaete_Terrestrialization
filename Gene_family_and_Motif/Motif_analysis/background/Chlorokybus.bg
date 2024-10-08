@@ -1,0 +1,24 @@
+# 1-order Markov frequencies from file /data/yurx/work/Terrestrialization_new/database/genome/Chlorokybus.fasta
+# seqs: 3836    min: 200    max: 2709767    avg: 19378.4    sum: 74335726    alph: DNA
+# order 0
+A 2.419e-01
+C 2.581e-01
+G 2.581e-01
+T 2.419e-01
+# order 1
+AA 5.693e-02
+AC 6.550e-02
+AG 6.221e-02
+AT 5.731e-02
+CA 9.104e-02
+CC 5.461e-02
+CG 5.018e-02
+CT 6.221e-02
+GA 5.178e-02
+GC 8.615e-02
+GG 5.461e-02
+GT 6.550e-02
+TA 4.221e-02
+TC 5.178e-02
+TG 9.104e-02
+TT 5.693e-02

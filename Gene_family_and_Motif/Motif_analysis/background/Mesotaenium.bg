@@ -1,0 +1,24 @@
+# 1-order Markov frequencies from file /data/yurx/work/Terrestrialization_new/database/genome/Mesotaenium.fasta
+# seqs: 13942    min: 199    max: 1840379    avg: 12463.7    sum: 173768482    alph: DNA
+# order 0
+A 2.404e-01
+C 2.596e-01
+G 2.596e-01
+T 2.404e-01
+# order 1
+AA 6.169e-02
+AC 5.527e-02
+AG 7.055e-02
+AT 5.293e-02
+CA 7.663e-02
+CC 6.680e-02
+CG 4.559e-02
+CT 7.055e-02
+GA 6.100e-02
+GC 7.650e-02
+GG 6.680e-02
+GT 5.527e-02
+TA 4.110e-02
+TC 6.100e-02
+TG 7.663e-02
+TT 6.169e-02

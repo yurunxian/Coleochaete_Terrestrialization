@@ -1,0 +1,24 @@
+# 1-order Markov frequencies from file /data/yurx/work/Terrestrialization_new/database/genome/Ulva.fasta
+# seqs: 318    min: 1619    max: 3623364    avg: 309700.3    sum: 98484689    alph: DNA
+# order 0
+A 2.142e-01
+C 2.858e-01
+G 2.858e-01
+T 2.142e-01
+# order 1
+AA 4.058e-02
+AC 6.080e-02
+AG 6.234e-02
+AT 5.046e-02
+CA 9.025e-02
+CC 6.769e-02
+CG 6.555e-02
+CT 6.234e-02
+GA 5.546e-02
+GC 1.019e-01
+GG 6.769e-02
+GT 6.080e-02
+TA 2.789e-02
+TC 5.546e-02
+TG 9.025e-02
+TT 4.058e-02

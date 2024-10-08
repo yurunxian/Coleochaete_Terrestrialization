@@ -1,0 +1,24 @@
+# 1-order Markov frequencies from file /data/yurx/work/Terrestrialization_new/database/genome/Adiantum.fasta
+# seqs: 601    min: 11097    max: 194202920    avg: 8024235.6    sum: 4822565590    alph: DNA
+# order 0
+A 2.914e-01
+C 2.086e-01
+G 2.086e-01
+T 2.914e-01
+# order 1
+AA 9.175e-02
+AC 5.354e-02
+AG 6.751e-02
+AT 7.864e-02
+CA 7.404e-02
+CC 4.717e-02
+CG 1.984e-02
+CT 6.751e-02
+GA 6.409e-02
+GC 4.376e-02
+GG 4.717e-02
+GT 5.354e-02
+TA 6.155e-02
+TC 6.409e-02
+TG 7.404e-02
+TT 9.175e-02
