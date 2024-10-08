@@ -1,0 +1,78 @@
+Cluster	GOterm	Description	Count
+[0]	GO:0098687	chromosomal region	15/18
+[0]	GO:0040029	epigenetic regulation of gene expression	14/18
+[0]	GO:0000790	chromatin	14/18
+[0]	GO:0016458	obsolete gene silencing	13/18
+[0]	GO:0051052	regulation of DNA metabolic process	13/18
+[0]	GO:0031047	regulatory ncRNA-mediated gene silencing	11/18
+[0]	GO:0071359	cellular response to dsRNA	11/18
+[0]	GO:0034249	negative regulation of amide metabolic process	11/18
+[0]	GO:0032200	telomere organization	11/18
+[0]	GO:0043331	response to dsRNA	11/18
+
+[1]	GO:0000790	chromatin	16/20
+[1]	GO:0030139	endocytic vesicle	16/20
+[1]	GO:0043900	obsolete regulation of multi-organism process	16/20
+[1]	GO:0010564	regulation of cell cycle process	16/20
+[1]	GO:0034762	regulation of transmembrane transport	15/20
+[1]	GO:0012506	vesicle membrane	15/20
+[1]	GO:0031984	organelle subcompartment	15/20
+[1]	GO:0030659	cytoplasmic vesicle membrane	15/20
+[1]	GO:0044433	obsolete cytoplasmic vesicle part	15/20
+[1]	GO:0034765	regulation of monoatomic ion transmembrane transport	14/20
+
+[2]	GO:0031111	negative regulation of microtubule polymerization or depolymerization	17/15
+[2]	GO:0007026	negative regulation of microtubule depolymerization	16/15
+[2]	GO:0007059	chromosome segregation	16/15
+[2]	GO:0031114	regulation of microtubule depolymerization	16/15
+[2]	GO:0030705	cytoskeleton-dependent intracellular transport	15/15
+[2]	GO:0010970	transport along microtubule	14/15
+[2]	GO:0007018	microtubule-based movement	14/15
+[2]	GO:0072384	organelle transport along microtubule	13/15
+[2]	GO:0030031	cell projection assembly	13/15
+[2]	GO:0044441	obsolete ciliary part	12/15
+
+[3]	GO:0030312	external encapsulating structure	11/18
+[3]	GO:0005618	cell wall	11/18
+[3]	GO:0009507	chloroplast	10/18
+[3]	GO:0032432	actin filament bundle	9/18
+[3]	GO:0042641	actomyosin	9/18
+[3]	GO:0097517	contractile actin filament bundle	9/18
+[3]	GO:0001725	stress fiber	9/18
+[3]	GO:0014902	myotube differentiation	8/18
+[3]	GO:0009119	ribonucleoside metabolic process	8/18
+[3]	GO:0046128	purine ribonucleoside metabolic process	8/18
+
+[4]	GO:0035821	modulation of process of another organism	6/16
+[4]	GO:0051701	biological process involved in interaction with host	6/16
+[4]	GO:0044764	obsolete multi-organism cellular process	6/16
+[4]	GO:0044003	modulation by symbiont of host process	6/16
+[4]	GO:0051169	nuclear transport	6/16
+[4]	GO:0006913	nucleocytoplasmic transport	6/16
+[4]	GO:0044419	biological process involved in interspecies interaction between organisms	6/16
+[4]	GO:0019048	modulation by virus of host process	6/16
+[4]	GO:0051817	obsolete modulation of process of other organism involved in symbiotic interaction	6/16
+[4]	GO:0044403	biological process involved in symbiotic interaction	6/16
+
+[5]	GO:0016591	RNA polymerase II, holoenzyme	13/7
+[5]	GO:0034062	5'-3' RNA polymerase activity	12/7
+[5]	GO:0003899	DNA-directed 5'-3' RNA polymerase activity	12/7
+[5]	GO:0005665	RNA polymerase II, core complex	12/7
+[5]	GO:0044452	obsolete nucleolar part	8/7
+[5]	GO:0006360	transcription by RNA polymerase I	8/7
+[5]	GO:0005736	RNA polymerase I complex	8/7
+[5]	GO:0098781	obsolete ncRNA transcription	5/7
+[5]	GO:0016458	obsolete gene silencing	5/7
+[5]	GO:1903844	regulation of cellular response to transforming growth factor beta stimulus	3/7
+
+[6]	GO:0071260	cellular response to mechanical stimulus	2/2
+[6]	GO:0051098	regulation of binding	2/2
+[6]	GO:0071214	cellular response to abiotic stimulus	2/2
+[6]	GO:0051101	regulation of DNA binding	2/2
+[6]	GO:0043392	negative regulation of DNA binding	2/2
+[6]	GO:0051100	negative regulation of binding	2/2
+
+[7]	GO:0032451	demethylase activity	2/2
+
+[8]	GO:0051011	microtubule minus-end binding	2/2
+
