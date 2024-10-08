@@ -3,3 +3,4 @@
 *.ipynb linguist-language=NA
 *.go linguist-language=NA
 *.GO linguist-language=NA
+*.html linguist-language=NA
