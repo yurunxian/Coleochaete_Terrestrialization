@@ -1,1 +1,0 @@
-((((((((((Physcomitrium<1>,Sphagnum<2>)<30>,Marchantia<3>)<29>,Anthoceros<4>)<28>,(((Arabidopsis<5>,Oryza<6>)<33>,Cycas<7>)<32>,Adiantum<8>)<31>)<27>,(((Zygnema<9>,Mesotaenium<10>)<36>,Penium<11>)<35>,Spirogloea<12>)<34>)<26>,Coleochaete<13>)<25>,Chara<14>)<24>,Klebsormidium<15>)<23>,(Chlorokybus<16>,Mesostigma<17>)<37>)<22>,((Volvox<18>,Chlamydomonas<19>)<39>,Ulva<20>)<38>)<21>
