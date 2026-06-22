@@ -1,0 +1,98 @@
+TAA	Alliinase_C, Aminotran_1_2	EGF_alliinase
+YUCCA	FMO-like|Lys_Orn_oxgnase|Pyr_redox_*	
+TIR1/AFB	F-box_5, Transp_inhibit	
+AUX/IAA	AUX_IAA	
+TPL	WD40|ANAPC4_WD40, zf_topless	
+ARF	B3, Auxin_resp	
+GH3	GH3	
+PIN	Mem_trans	
+PILS	Mem_trans	
+PID	Pkinase|PK_Tyr_Ser-Thr, PAS*	PAS
+AUX/LAX	Aa_trans	
+ABCB	ABC_tran|ABC_membrane|SMC_N	
+AP-IPT	IPPT	
+tRNA-IPT	IPPT	
+CYP35A	p450	
+CHK (AHK1)	Response_reg, HisKA, HATPase_c	
+CHK (AHK5)	Response_reg, HATPase_c	
+CHK (AHK2/3/4)	Response_reg, HisKA, HATPase_c, CHASE	
+HP	Hpt	
+RR-A	Response_reg	
+RR-B	Response_reg	
+CPS/KS	Terpene_syn*	
+KO	p450	
+KAO	p450	
+GA3ox	2OG-FeII_Oxy, DIOX_N	
+GA20ox	2OG-FeII_Oxy, DIOX_N	
+GID1	Abhydrolase_3	
+GID2	-	
+DELLA	GRAS	
+ZEP/ABA1	FAD_binding_3	
+ABA4	ABA4-like	
+NCED	RPE65	
+ABA2	adh_short*	
+ABA3	Aminotran_5, MOSC_N	
+AAO	FAD_binding_5, Ald_Xan_dh_C, Fer2_2, CO_deh_flav_C, MoCoBD_*	
+PYR/PYL	Polyketide_cyc2	
+GCR1	Dicty_CAR	
+GCR2	LANC_like	
+GTG	ABA_GPCR, GPHR_N	
+PP2C group A	PP2C	
+SNRK2 II and III	Pkinase|PK_Tyr_Ser-Thr	
+bZIP group A	bZIP_1	
+CPK3	Pkinase|PK_Tyr_Ser-Thr, EF-hand_*	
+ABCG25/40	AAA_21|ABC_tran, ABC2_membrane*	
+DTX50	MatE	
+AIT	PTR2	
+ACS	Aminotran_1_2	
+ACO	Pkinase|PK_Tyr_Ser-Thr, EF-hand_*	
+ETR subfamily I	Response_reg, HisKA, GAF, HATPase_c	
+CTR1	Pkinase|PK_Tyr_Ser-Thr, EDR1	
+EIN2	Nramp	
+EBF	LRR_6	
+EIN3	EIN3_DNA-bd	
+D27	D27-like_C	
+CCD7/MAX3	RPE65	
+CCD8/MAX4	RPE65	
+MAX1	p450	
+LBO1	2OG-FeII_Oxy, DIOX_N	
+KAI2	Abhydrolase_*	
+D14	Abhydrolase_*	
+MAX2	-	
+SMXL	-	
+LOX	Lipoxygenase	
+AOS	p450	
+AOC	Allene_ox_cyc	
+OPR	Oxidored_FMN	
+KAT	Thiolase_N, Thiolase_C	
+MFP	ECH_*, 3HCDH*	
+JAR1	GH3	
+ACX4	Acyl-CoA_dh*	
+ACX2	ACOX	
+ACX1/5	ACOX, Acyl-CoA_ox_N	
+JMT	Methyltransf_7	
+COI1	F-box_5, Transp_inhibit	
+JAZ	tify	
+NINJA	-	
+MYC/JAI1	HLH, bHLH-MYC_N	
+CTS	ABC_tran, ABC_membrane_2	
+JASSY	DUF220	
+ICS	Abhydrolase_*	
+PAL	Lyase_aromatic	
+EDS5	MatE	
+AIM1	ECH_*, 3HCDH*	
+NPR	BTB	
+TGA	DOG1	
+DET2	Steroid_dh	
+DWF4	p450	
+ROT3	p450	
+CPD	p450	
+BR6ox	p450	
+BRI1/BRL1/3	Pkinase|PK_Tyr_Ser-Thr, LRR_*	
+BAK1	Pkinase|PK_Tyr_Ser-Thr, LRR_*	
+CDG1	Pkinase|PK_Tyr_Ser-Thr	
+BKI1	-	
+BSK	Pkinase|PK_Tyr_Ser-Thr	
+BSU1	Metallophos, Kelch_*	
+BIN2	Pkinase|PK_Tyr_Ser-Thr	
+BZR1/BES1	BES1_N	
