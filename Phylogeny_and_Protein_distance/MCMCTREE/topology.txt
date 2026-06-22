@@ -1,3 +1,0 @@
-20	1
-
-((((((((((Physcomitrium,Sphagnum),Marchantia),Anthoceros),(((Arabidopsis,Oryza),Cycas),Adiantum))'B(4.735,5.148)',(((Zygnema,Mesotaenium),Penium),Spirogloea)),Coleochaete),Chara),Klebsormidium),(Chlorokybus,Mesostigma))'B(6.291,8.909)',((Volvox,Chlamydomonas),Ulva))'B(6.699,9.724)';
