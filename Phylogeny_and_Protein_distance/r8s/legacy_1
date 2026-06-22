@@ -1,0 +1,29 @@
+#NEXUS
+
+begin trees;
+tree PAUP_9 = [&U] ((((((((((Physcomitrium:0.2654150000000002,Sphagnum:0.20501100000000005):0.11807599999999985,Marchantia:0.34025399999999983):0.034329000000000054,Anthoceros:0.40322000000000013):0.030945,(((Arabidopsis:0.33557100000000006,Oryza:0.3377699999999999):0.18917300000000004,Cycas:0.23597099999999993):0.1265750000000001,Adiantum:0.41610100000000005):0.08089799999999991):0.16580499999999998,(((Zygnema:0.4549209999999997,Mesotaenium:0.45841299999999974):0.03865100000000021,Penium:0.773244):0.046314999999999884,Spirogloea:0.5286010000000001):0.05640900000000015):0.03643299999999994,Coleochaete:0.5048569999999999):0.041365000000000096,Chara:0.595777):0.06779699999999989,Klebsormidium:0.560567):0.15046399999999993,(Chlorokybus:0.624706,Mesostigma:0.8136109999999999):0.09267900000000018):0.2162495,((Volvox:0.19640400000000002,Chlamydomonas:0.1939519999999999):0.5669630000000001,Ulva:1.2500129999999998):0.21624950000000018);;
+;
+End;
+
+begin rates;
+
+blformat nsites=386206 lengths=persite;
+
+collapse;
+
+mrca ANGIO Arabidopsis Oryza;
+mrca LAND Arabidopsis Marchantia;
+mrca BRYO Sphagnum Physcomitrium;
+mrca GREEN Ulva Chlamydomonas;
+
+constrain taxon=ANGIO max_age=163 min_age=142;
+constrain taxon=LAND max_age=497 min_age=460;
+constrain taxon=BRYO max_age=364 min_age=236;
+constrain taxon=GREEN max_age=760 min_age=363;
+ 
+divtime method=np algorithm=pl;
+showage;
+describe plot=chronogram;
+describe plot=tree_description;
+
+end;
