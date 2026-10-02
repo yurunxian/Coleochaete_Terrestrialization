@@ -11,19 +11,19 @@ open (IN,"<input.txt") or die();
 #	--print_lineage	Print gene list for duplicated clades
 
 while (<IN>) {if (/(\S+)/) {
-#	system("perl 2_get_duplication.node1-6.pl -i $1 -b 50 --force_land -s 2 --print_lineage");
-#	system("perl 2_get_duplication.node1-6.pl -i $1 -b 50 --force_land -s 1 --print_lineage");
-#	system("perl 2_get_duplication.node1-6.pl -i $1 -b 80 --force_land -s 2 --print_lineage");
-#	system("perl 2_get_duplication.node1-6.pl -i $1 -b 80 --force_land -s 1 --print_lineage");
+	system("perl 2_get_duplication.node1-6.pl -i $1 -b 50 --force_land -s 2 --print_lineage");
+	system("perl 2_get_duplication.node1-6.pl -i $1 -b 50 --force_land -s 1 --print_lineage");
+	system("perl 2_get_duplication.node1-6.pl -i $1 -b 80 --force_land -s 2 --print_lineage");
+	system("perl 2_get_duplication.node1-6.pl -i $1 -b 80 --force_land -s 1 --print_lineage");
 
-#	system("perl 2_get_duplication.node7-12.pl -i $1 -b 50 --force_land -s 2");
+	system("perl 2_get_duplication.node7-12.pl -i $1 -b 50 --force_land -s 2");
 	system("perl 2_get_duplication.node7-12.pl -i $1 -b 50 --force_land -s 1");
-#	system("perl 2_get_duplication.node7-12.pl -i $1 -b 80 --force_land -s 2");
-#	system("perl 2_get_duplication.node7-12.pl -i $1 -b 80 --force_land -s 1");
+	system("perl 2_get_duplication.node7-12.pl -i $1 -b 80 --force_land -s 2");
+	system("perl 2_get_duplication.node7-12.pl -i $1 -b 80 --force_land -s 1");
 
-#	system("perl 2_get_duplication.node13-15.pl -i $1 -b 50 --force_land -s 2");
-#	system("perl 2_get_duplication.node13-15.pl -i $1 -b 50 --force_land -s 1");
-#	system("perl 2_get_duplication.node13-15.pl -i $1 -b 80 --force_land -s 2");
-#	system("perl 2_get_duplication.node13-15.pl -i $1 -b 80 --force_land -s 1");
+	system("perl 2_get_duplication.node13-15.pl -i $1 -b 50 --force_land -s 2");
+	system("perl 2_get_duplication.node13-15.pl -i $1 -b 50 --force_land -s 1");
+	system("perl 2_get_duplication.node13-15.pl -i $1 -b 80 --force_land -s 2");
+	system("perl 2_get_duplication.node13-15.pl -i $1 -b 80 --force_land -s 1");
 	}
 }
