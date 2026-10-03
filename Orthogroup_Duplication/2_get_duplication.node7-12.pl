@@ -305,7 +305,7 @@ sub get_lineage_number {
 	@node_tip = uniq(@node_tip);
 	foreach my $i (@node_tip) {$node_tip{$clade{$i}}++}
 	foreach my $i (@child_tip) {$child_tip{$clade{$i}}++}
-	for (my $i = 7; $i < $lineage_number+1; $i++) {
+	for (my $i = 1; $i < $lineage_number+1; $i++) {
 		if (exists $node_tip{$i}) {push @node_result, $node_tip{$i}}
 		else{push @node_result, "0"}
 		if (exists $child_tip{$i}) {push @child_result, $child_tip{$i}}
@@ -340,7 +340,7 @@ sub get_lineage_number_land {
 	@node_tip = uniq(@node_tip);
 	foreach my $i (@node_tip) {$node_tip{$clade_land{$i}}++}
 	foreach my $i (@child_tip) {$child_tip{$clade_land{$i}}++}
-	for (my $i = 7; $i < $lineage_number+7; $i++) {
+	for (my $i = 1; $i < $lineage_number+7; $i++) {
 		if (exists $node_tip{$i}) {push @node_result, $node_tip{$i}}
 		else{push @node_result, "0"}
 		if (exists $child_tip{$i}) {push @child_result, $child_tip{$i}}
@@ -352,9 +352,9 @@ sub get_lineage_number_land {
 	else{
 		my $node_early = 0;
 		my $child_early = 0;
-		for (my $i = 0; $i < scalar @node_result; $i++) {if ($node_result[$i] > 0) {$node_early = $i+1; last}}
-		for (my $i = 0; $i < scalar @child_result; $i++) {if ($child_result[$i] > 0) {$child_early = $i+1; last}}
-		return $node_early+6,$child_early+6;
+		for (my $i = 1; $i < scalar @node_result; $i++) {if ($node_result[$i] > 0) {$node_early = $i+1; last}}
+		for (my $i = 1; $i < scalar @child_result; $i++) {if ($child_result[$i] > 0) {$child_early = $i+1; last}}
+		return $node_early,$child_early;
 	}
 #	return join("-",@node_result),join("-",@child_result);
 }

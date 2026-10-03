@@ -210,7 +210,7 @@ sub get_lineage_number_Zygnema {
 	@node_tip = uniq(@node_tip);
 	foreach my $i (@node_tip) {$node_tip{$clade_Zygnema{$i}}++}
 	foreach my $i (@child_tip) {$child_tip{$clade_Zygnema{$i}}++}
-	for (my $i = 6; $i < 10; $i++) {
+	for (my $i = 1; $i < $lineage_number+7; $i++) {
 		if (exists $node_tip{$i}) {push @node_result, $node_tip{$i}}
 		else{push @node_result, "0"}
 		if (exists $child_tip{$i}) {push @child_result, $child_tip{$i}}
