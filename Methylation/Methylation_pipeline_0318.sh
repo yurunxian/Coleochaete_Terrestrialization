@@ -48,13 +48,6 @@ awk '{if ($5>30) print}' CHG.CHH.ref.bed | grep "m" > CHG.CHH.ref.m.bed
 cat CpG.ref.m.bed CHG.CHH.ref.m.bed > ref.m.bed
 perl get_methy_type.pl > Coleochaete.methyl.bed
 
-#####################
-#   CG	 61137573  	#
-#   CHG	 12175305  	#
-#   CHH	 130783    	#
-#####################
-
-
 bedSort final.bedgraph final.sort.bedgraph
 wigToBigWig final.sort.bedgraph chrom.sizes final.bw
 computeMatrix scale-regions -S final.bw -R gene.bed -b 2000 -a 2000 -p 2 -o final.gene.gz
